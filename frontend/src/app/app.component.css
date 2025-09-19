@@ -1,0 +1,79 @@
+/* Night Sky Background */
+.night {
+  position: fixed; /* Covers the entire viewport */
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: radial-gradient(ellipse at bottom, #1c2837 0%, #050608 100%);
+  overflow: hidden;
+  z-index: -1;
+}
+
+/* Shooting Stars */
+.shooting_star {
+  position: absolute;
+  width: 150px; /* Length of the shooting star */
+  height: 2px; /* Thickness of the shooting star */
+  background: linear-gradient(-45deg, rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0));
+  border-radius: 999px;
+  filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.7));
+  animation: tail 2s ease-in-out infinite, shooting 2s ease-in-out infinite;
+}
+
+/* Keyframes for Tail Animation */
+@keyframes tail {
+  0% {
+    width: 0;
+  }
+  30% {
+    width: 150px;
+  }
+  100% {
+    width: 0;
+  }
+}
+
+/* Keyframes for Shooting Star Movement */
+@keyframes shooting {
+  0% {
+    transform: translate(0, 0);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(600px, 300px); /* Moves diagonally across the screen */
+    opacity: 0;
+  }
+}
+
+/* Generate Multiple Shooting Stars with Different Delays */
+.shooting_star:nth-child(1) {
+  top: 10%;
+  left: 5%;
+  animation-delay: 0s;
+}
+
+.shooting_star:nth-child(2) {
+  top: 30%;
+  left: 20%;
+  animation-delay: 0.5s;
+}
+
+.shooting_star:nth-child(3) {
+  top: 50%;
+  left: 40%;
+  animation-delay: 1s;
+}
+
+.shooting_star:nth-child(4) {
+  top: 70%;
+  left: 60%;
+  animation-delay: 1.5s;
+}
+
+.shooting_star:nth-child(5) {
+  top: 90%;
+  left: 80%;
+  animation-delay: 2s;
+}
+

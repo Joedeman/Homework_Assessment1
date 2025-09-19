@@ -1,0 +1,47 @@
+
+<h1 class="text-center text-primary" style="font-family: 'Arial', sans-serif;">
+  <span style="font-size: 2em; font-weight: bold;">Our Amazing Products</span>
+</h1>
+
+<div class="container">
+  <div class="row">
+    <div *ngFor="let product of products" class="col-md-4 mb-4">
+      <div class="card shadow-sm p-3 border border-info product-card">
+        <div class="card-body">
+          <h5 class="card-title"><strong>Name: {{ product.name }}</strong></h5>
+          <p class="card-text"><strong>Price:</strong> R{{ product.price.toFixed(2) }}</p>
+          <p class="card-text"><strong>Description:</strong> {{ product.description }}</p>
+        </div>
+        <!-- Buttons -->
+        <div class="card-footer bg-light d-flex justify-content-between">
+          <button class="btn btn-info btn-sm" (click)="toggleEdit(product)">✏ Edit</button>
+          <button class="btn btn-danger btn-sm" (click)="deleteProduct(product.id)">🗑 Delete</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<!-- Inline Edit Form -->
+<div *ngIf="selectedProduct" class="card mt-4" #editForm>
+  <div class="card-header bg-info text-white">
+    <strong>Edit Product</strong>
+    <button class="btn-close float-end" (click)="selectedProduct = null"></button>
+  </div>
+  <div class="card-body">
+    <form (ngSubmit)="saveProduct()">
+      <div class="mb-3">
+        <label for="productName" class="form-label">Name</label>
+        <input type="text" id="productName" class="form-control" [(ngModel)]="selectedProduct.name" name="name" required>
+      </div>
+      <div class="mb-3">
+        <label for="productPrice" class="form-label">Price</label>
+        <input type="number" id="productPrice" class="form-control" [(ngModel)]="selectedProduct.price" name="price" required>
+      </div>
+      <div class="mb-3">
+        <label for="productDescription" class="form-label">Description</label>
+        <textarea id="productDescription" class="form-control" [(ngModel)]="selectedProduct.description" name="description"></textarea>
+      </div>
+      <button type="submit" class="btn btn-success">Save Changes</button>
+    </form>
+  </div>
+</div>

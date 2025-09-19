@@ -1,0 +1,229 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE72F9B0-5755-439D-A177-26CD401DF5CE}|u23642324_HW01_API\\u23642324_HW01_API.csproj|c:\\users\\joseph marota\\onedrive - university of pretoria\\final year\\inf 354\\u23642324_hw01_api\\u23642324_hw01_api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE72F9B0-5755-439D-A177-26CD401DF5CE}|u23642324_HW01_API\\u23642324_HW01_API.csproj|solutionrelative:u23642324_hw01_api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE72F9B0-5755-439D-A177-26CD401DF5CE}|u23642324_HW01_API\\u23642324_HW01_API.csproj|c:\\users\\joseph marota\\onedrive - university of pretoria\\final year\\inf 354\\u23642324_hw01_api\\u23642324_hw01_api\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE72F9B0-5755-439D-A177-26CD401DF5CE}|u23642324_HW01_API\\u23642324_HW01_API.csproj|solutionrelative:u23642324_hw01_api\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE72F9B0-5755-439D-A177-26CD401DF5CE}|u23642324_HW01_API\\u23642324_HW01_API.csproj|c:\\users\\joseph marota\\onedrive - university of pretoria\\final year\\inf 354\\u23642324_hw01_api\\u23642324_hw01_api\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE72F9B0-5755-439D-A177-26CD401DF5CE}|u23642324_HW01_API\\u23642324_HW01_API.csproj|solutionrelative:u23642324_hw01_api\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE72F9B0-5755-439D-A177-26CD401DF5CE}|u23642324_HW01_API\\u23642324_HW01_API.csproj|c:\\users\\joseph marota\\onedrive - university of pretoria\\final year\\inf 354\\u23642324_hw01_api\\u23642324_hw01_api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE72F9B0-5755-439D-A177-26CD401DF5CE}|u23642324_HW01_API\\u23642324_HW01_API.csproj|solutionrelative:u23642324_hw01_api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE72F9B0-5755-439D-A177-26CD401DF5CE}|u23642324_HW01_API\\u23642324_HW01_API.csproj|c:\\users\\joseph marota\\onedrive - university of pretoria\\final year\\inf 354\\u23642324_hw01_api\\u23642324_hw01_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FE72F9B0-5755-439D-A177-26CD401DF5CE}|u23642324_HW01_API\\u23642324_HW01_API.csproj|solutionrelative:u23642324_hw01_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B810453-084A-458D-8A85-24A7B3964950}|ProductTests\\ProductTests.csproj|c:\\users\\joseph marota\\onedrive - university of pretoria\\final year\\inf 354\\u23642324_hw01_api\\producttests\\controller\\productcontrollertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B810453-084A-458D-8A85-24A7B3964950}|ProductTests\\ProductTests.csproj|solutionrelative:producttests\\controller\\productcontrollertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE72F9B0-5755-439D-A177-26CD401DF5CE}|u23642324_HW01_API\\u23642324_HW01_API.csproj|c:\\users\\joseph marota\\onedrive - university of pretoria\\final year\\inf 354\\u23642324_hw01_api\\u23642324_hw01_api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE72F9B0-5755-439D-A177-26CD401DF5CE}|u23642324_HW01_API\\u23642324_HW01_API.csproj|solutionrelative:u23642324_hw01_api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE72F9B0-5755-439D-A177-26CD401DF5CE}|u23642324_HW01_API\\u23642324_HW01_API.csproj|c:\\users\\joseph marota\\onedrive - university of pretoria\\final year\\inf 354\\u23642324_hw01_api\\u23642324_hw01_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE72F9B0-5755-439D-A177-26CD401DF5CE}|u23642324_HW01_API\\u23642324_HW01_API.csproj|solutionrelative:u23642324_hw01_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B810453-084A-458D-8A85-24A7B3964950}|ProductTests\\ProductTests.csproj|c:\\users\\joseph marota\\onedrive - university of pretoria\\final year\\inf 354\\u23642324_hw01_api\\producttests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B810453-084A-458D-8A85-24A7B3964950}|ProductTests\\ProductTests.csproj|solutionrelative:producttests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE72F9B0-5755-439D-A177-26CD401DF5CE}|u23642324_HW01_API\\u23642324_HW01_API.csproj|c:\\users\\joseph marota\\onedrive - university of pretoria\\final year\\inf 354\\u23642324_hw01_api\\u23642324_hw01_api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FE72F9B0-5755-439D-A177-26CD401DF5CE}|u23642324_HW01_API\\u23642324_HW01_API.csproj|solutionrelative:u23642324_hw01_api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE72F9B0-5755-439D-A177-26CD401DF5CE}|u23642324_HW01_API\\u23642324_HW01_API.csproj|c:\\users\\joseph marota\\onedrive - university of pretoria\\final year\\inf 354\\u23642324_hw01_api\\u23642324_hw01_api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE72F9B0-5755-439D-A177-26CD401DF5CE}|u23642324_HW01_API\\u23642324_HW01_API.csproj|solutionrelative:u23642324_hw01_api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\u23642324_HW01_API\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "u23642324_HW01_API\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\u23642324_HW01_API\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "u23642324_HW01_API\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowCMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-09T16:07:37.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\u23642324_HW01_API\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "u23642324_HW01_API\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\u23642324_HW01_API\\Models\\Product.cs",
+              "RelativeToolTip": "u23642324_HW01_API\\Models\\Product.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-15T19:55:58.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\u23642324_HW01_API\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "u23642324_HW01_API\\Repositories\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\u23642324_HW01_API\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "u23642324_HW01_API\\Repositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-15T20:16:46.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\u23642324_HW01_API\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "u23642324_HW01_API\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\u23642324_HW01_API\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "u23642324_HW01_API\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAUwDYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-15T19:47:24.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\u23642324_HW01_API\\appsettings.json",
+              "RelativeDocumentMoniker": "u23642324_HW01_API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\u23642324_HW01_API\\appsettings.json",
+              "RelativeToolTip": "u23642324_HW01_API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAB2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-11T20:33:01.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\u23642324_HW01_API\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "u23642324_HW01_API\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\u23642324_HW01_API\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "u23642324_HW01_API\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-09T15:01:34.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductControllerTest.cs",
+              "DocumentMoniker": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\ProductTests\\Controller\\ProductControllerTest.cs",
+              "RelativeDocumentMoniker": "ProductTests\\Controller\\ProductControllerTest.cs",
+              "ToolTip": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\ProductTests\\Controller\\ProductControllerTest.cs",
+              "RelativeToolTip": "ProductTests\\Controller\\ProductControllerTest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T09:28:00.167Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\u23642324_HW01_API\\Program.cs",
+              "RelativeDocumentMoniker": "u23642324_HW01_API\\Program.cs",
+              "ToolTip": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\u23642324_HW01_API\\Program.cs",
+              "RelativeToolTip": "u23642324_HW01_API\\Program.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAABsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-16T23:23:30.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\ProductTests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "ProductTests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\ProductTests\\UnitTest1.cs",
+              "RelativeToolTip": "ProductTests\\UnitTest1.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-23T03:56:36.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\u23642324_HW01_API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "u23642324_HW01_API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\u23642324_HW01_API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "u23642324_HW01_API\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAgAAAAAAAAAAABRwBoAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-17T15:50:01.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\u23642324_HW01_API\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "u23642324_HW01_API\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Joseph Marota\\OneDrive - University of Pretoria\\Final Year\\INF 354\\u23642324_HW01_API\\u23642324_HW01_API\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "u23642324_HW01_API\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-15T20:35:40.516Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

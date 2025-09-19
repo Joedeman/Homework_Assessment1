@@ -1,0 +1,48 @@
+<nav class="navbar navbar-expand-lg" style="box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); background: transparent;">
+  <div class="container">
+    <a class="navbar-brand" href="#" style="font-family: 'Arial', sans-serif; font-size: 1.5em; font-weight: bold; color: blue;">
+      HW01_Angular
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link nav-link-custom" routerLink="/" routerLinkActive="active">
+            Product Listing
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link nav-link-custom" routerLink="/product-form" routerLinkActive="active">
+           Add Product
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<style>
+  .nav-link-custom {
+    color: blue !important;
+    font-family: 'Arial', sans-serif;
+    transition: color 0.3s ease-in-out;
+  }
+
+  .nav-link-custom:hover {
+    color: darkblue !important;
+  }
+</style>
+
+<div class="night">
+  <div class="shooting_star"></div>
+  <div class="shooting_star"></div>
+  <div class="shooting_star"></div>
+  <div class="shooting_star"></div>
+  <div class="shooting_star"></div>
+</div>
+
+<div class="container mt-4">
+  <router-outlet></router-outlet>
+</div>

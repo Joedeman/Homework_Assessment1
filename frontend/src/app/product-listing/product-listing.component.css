@@ -1,0 +1,75 @@
+.product-card {
+  background: rgba(255, 255, 255, 0.1); /* Light transparency */
+  color: #ddd; /* Soft white text */
+  border: 1px solid rgba(0, 183, 255, 0.5); /* Subtle border */
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.product-card:hover {
+  transform: scale(1.05); /* Zoom-in effect */
+  box-shadow: 0 8px 16px rgba(0, 183, 255, 0.3); /* Soft glow */
+}
+
+.card-body {
+  background: rgba(255, 255, 255, 0.05); /* Lighter background inside */
+}
+
+.card-footer {
+  background: rgba(255, 255, 255, 0.02); /* Semi-transparent footer */
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.card-header {
+  background: rgba(0, 183, 255, 0.2); /* Soft blue for edit form header */
+}
+
+.form-control {
+  background: rgba(255, 255, 255, 0.1); /* Transparent input */
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff; /* White text */
+}
+
+.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.6); /* Dim placeholder */
+}
+
+.card.mt-4 {
+  background: rgba(255, 255, 255, 0.1); /* Light transparency */
+  color: #ddd; /* Soft white text */
+  border: 1px solid rgba(0, 183, 255, 0.5); /* Subtle border */
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.card.mt-4:hover {
+  transform: scale(1.02); /* Slight zoom-in effect */
+  box-shadow: 0 8px 16px rgba(0, 183, 255, 0.3); /* Soft glow */
+}
+
+.card-header {
+  background: rgba(0, 183, 255, 0.2); /* Semi-transparent blue header */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.card-body {
+  background: rgba(255, 255, 255, 0.05); /* Lighter transparent background */
+}
+
+.form-control {
+  background: rgba(255, 255, 255, 0.1); /* Semi-transparent input */
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff; /* White text */
+}
+
+.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.6); /* Dim placeholder */
+}
+
+.btn-success {
+  background: rgba(40, 167, 69, 0.8); /* Slightly transparent green */
+  border: none;
+  transition: background 0.3s ease-in-out;
+}
+
+.btn-success:hover {
+  background: rgba(40, 167, 69, 1); /* Fully solid on hover */
+}

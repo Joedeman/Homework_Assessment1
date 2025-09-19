@@ -1,0 +1,6 @@
+@u23642324_HW01_API_HostAddress = http://localhost:5275
+
+GET {{u23642324_HW01_API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
